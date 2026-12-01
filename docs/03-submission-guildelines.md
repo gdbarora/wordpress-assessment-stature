@@ -77,14 +77,16 @@ There is no minimum or maximum commit requirement.
 
 After completing your assignment:
 
-1. Push your code to your private GitHub repository.
-2. Invite the GitHub account provided by STATURE as a collaborator.
-3. Ensure the repository is accessible to us.
+1. Push your completed work to your private GitHub repository.
+2. Add the GitHub account(s) shared in your recruitment email as collaborators.
+3. Ensure that the repository is private and that the invited collaborators have access.
 4. Submit your repository URL by replying to the recruitment email.
 
-**STATURE GitHub Account:** `YOUR_GITHUB_USERNAME`
+**Important:**
+- Use the specific GitHub repository details and collaborator email addresses provided in your recruitment email.
+- Do not submit your solution to the public assignment repository.
+- Please verify that the repository URL is correct and accessible before submitting.
 
-Replace this placeholder with the GitHub username provided in your recruitment email.
 
 ## 5. Time & Tools Used
 
